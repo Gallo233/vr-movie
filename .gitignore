@@ -6,3 +6,8 @@ coverage/
 *.log
 .env*
 !.env.example
+__pycache__/
+film/output/
+film/cache/
+film/assets/cloud-half.vdb
+*.blend1

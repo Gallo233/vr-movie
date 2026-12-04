@@ -1,0 +1,50 @@
+{
+  "file": "valley-cloud-water.vdb",
+  "sha256": "fe679767d9b749b16d52b9b3d9fdeb561e5a73dd77f3e29cb5e0bf2680dee9f6",
+  "attribution": "Fabian Jakub and Philipp Gregor, LMU Munich, 2022",
+  "source": "https://doi.org/10.57970/5d0k9-q2n86",
+  "license": "CC BY 4.0",
+  "horizontal_spacing_m": 25,
+  "voxel_grid_shape": [
+    256,
+    256,
+    58
+  ],
+  "centre_world_m": [
+    -1640.0,
+    1300.0,
+    -4300.0
+  ],
+  "orientation_z_rad": 0.31,
+  "effective_droplet_radius_m": 1e-05,
+  "field": "liquid kg/kg multiplied by the supplied base-state air density",
+  "topography_mask": "The 6.4 km simulation domain is placed in the film valley with a 520 m edge taper and a ground clearance.",
+  "frames": [
+    {
+      "grid": "density",
+      "source_seconds": 14400,
+      "active_voxels": 687942,
+      "relative_uncropped_water_mass_error": 3.7801908820594566e-11,
+      "maximum_extinction_m_inv": 0.24550920724868774,
+      "horizontal_cloud_fraction_after_site_mask": 0.742340087890625
+    },
+    {
+      "grid": "density_10s",
+      "source_seconds": 14410,
+      "active_voxels": 688883,
+      "relative_uncropped_water_mass_error": 1.287748667350402e-11,
+      "maximum_extinction_m_inv": 0.24837526679039001,
+      "horizontal_cloud_fraction_after_site_mask": 0.7431793212890625
+    },
+    {
+      "grid": "density_20s",
+      "source_seconds": 14420,
+      "active_voxels": 689461,
+      "relative_uncropped_water_mass_error": 3.43718726297446e-11,
+      "maximum_extinction_m_inv": 0.2512865364551544,
+      "horizontal_cloud_fraction_after_site_mask": 0.7435455322265625
+    }
+  ],
+  "independently_sampled_cells_verified_per_grid": 3801088,
+  "column_transmission_change_0_to_20s_mean": 0.09858697652816772
+}

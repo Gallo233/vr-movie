@@ -1,0 +1,45 @@
+{
+  "catalog": "https://www.data.gouv.fr/api/1/datasets/mnt-lidar-hd-grille-au-pas-de-50-cm-auvergne-rhone-alpes-2025-2027/",
+  "provider": "Centre Régional Auvergne-Rhône-Alpes de l'Information Géographique",
+  "source": "https://opendata@drive.opendata.craig.fr/public.php/webdav/altimetrie/lidar_hd/74_Haute-Savoie/LHD_D74_Haute-Savoie_2025_MNT_50cm_L93.cog.tif",
+  "license": "lov2",
+  "georeference": "EPSG:2154, NGF-IGN69",
+  "grid_metres": 0.5,
+  "native_tiff_dimensions": [
+    196000,
+    168000
+  ],
+  "native_tiles_read": 272,
+  "native_window": [
+    165888,
+    77824,
+    174080,
+    86528
+  ],
+  "averaging": "8 by 8 native 0.5 m elevations, then bilinear projection onto the site grid",
+  "native_covered_height_range_m": [
+    1325.230224609375,
+    2831.015869140625
+  ],
+  "resampled_rectangular_extent_fully_lidar_fraction": 0.9998813561535883,
+  "fallback": "IGN RGE ALTI in unsurveyed cells, with a 48 m transition on the LiDAR side",
+  "same_area_rge_alti_abs_difference_m_p50_p95": [
+    1.939453125,
+    12.868408203125
+  ],
+  "tile_rechecks": [
+    {
+      "row": 153,
+      "column": 325,
+      "native_sample_count": 262144,
+      "compressed_sha256": "97034261eec82ecd789df23d2aa8deaaabe79f51d1d61f16d8962a06ea5d045f"
+    },
+    {
+      "row": 167,
+      "column": 338,
+      "native_sample_count": 262144,
+      "compressed_sha256": "5db0e8ed792e9e079f0bf7437f032684c3427ff502aba5c70f99ff8e0ee07cbe"
+    }
+  ],
+  "height_grid_sha256": "d5acdab9b679c1f366a177e7d7b91c8629180e6ce0de861bc349238cf89e09a5"
+}

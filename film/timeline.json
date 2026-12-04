@@ -1,0 +1,14 @@
+{
+  "title": "星际漫游 180° · Cosmic Odyssey",
+  "fps": 90,
+  "eye_size": 4096,
+  "eye_separation_m": 0.064,
+  "shots": [
+    {"id":"dawn","title":"晨曦对接","start":0,"end":36,"chord":[55,110,164.81,220]},
+    {"id":"flyby","title":"穹顶漫步","start":36,"end":72,"chord":[65.41,130.81,196,246.94]},
+    {"id":"elevator","title":"太空电梯与行星发动机","start":72,"end":90,"cuts":[76,80,84,87],"chord":[65.41,98,146.83,220]},
+    {"id":"rings","title":"沧海星辰","start":90,"end":126,"cuts":[99,108],"chord":[73.42,146.83,220,261.63]},
+    {"id":"horizon","title":"视界边缘","start":126,"end":162,"chord":[49,98,146.83,233.08]},
+    {"id":"monolith","title":"黑石启示","start":162,"end":198,"chord":[55,110,174.61,261.63]}
+  ]
+}

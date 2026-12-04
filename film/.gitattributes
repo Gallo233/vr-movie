@@ -1,0 +1,3 @@
+# The production cache and the native image checks hash these source bytes.
+*.py text eol=lf
+timeline.json text eol=lf

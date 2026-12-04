@@ -1,0 +1,89 @@
+{
+  "source": "Copernicus DEM GLO-30, public 2021 AWS COG release",
+  "dataset": "https://doi.org/10.5270/ESA-c5d3d65",
+  "attribution": "produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved.",
+  "samples": "1 arc-second WGS84 point lattice, EGM2008 elevations in metres",
+  "reconstruction": "Four bilinear quadrature samples per mesh vertex footprint. Curvature and border transition applied in the mesh builder.",
+  "tile_files": [
+    {
+      "url": "https://copernicus-dem-30m.s3.eu-central-1.amazonaws.com/Copernicus_DSM_COG_10_N46_00_E006_00_DEM/Copernicus_DSM_COG_10_N46_00_E006_00_DEM.tif",
+      "sha256": "43372378d9fdbcba2d8acd6a2b58c8a0d19ba7d2d49e16297bc48d9365f26493",
+      "size": [
+        3600,
+        3600
+      ],
+      "tie": [
+        0.0,
+        0.0,
+        0.0,
+        6.0,
+        47.0,
+        0.0
+      ],
+      "scale": [
+        0.0002777777777777778,
+        0.0002777777777777778,
+        0.0
+      ]
+    },
+    {
+      "url": "https://copernicus-dem-30m.s3.eu-central-1.amazonaws.com/Copernicus_DSM_COG_10_N46_00_E007_00_DEM/Copernicus_DSM_COG_10_N46_00_E007_00_DEM.tif",
+      "sha256": "426e3d1492d94e4f23d444843f852ff5be675da5c4c14e661b5642006864047d",
+      "size": [
+        3600,
+        3600
+      ],
+      "tie": [
+        0.0,
+        0.0,
+        0.0,
+        7.0,
+        47.0,
+        0.0
+      ],
+      "scale": [
+        0.0002777777777777778,
+        0.0002777777777777778,
+        0.0
+      ]
+    },
+    {
+      "url": "https://copernicus-dem-30m.s3.eu-central-1.amazonaws.com/Copernicus_DSM_COG_10_N46_00_E008_00_DEM/Copernicus_DSM_COG_10_N46_00_E008_00_DEM.tif",
+      "sha256": "47769664394ee1ff3b51f5c1b43a3441d7f7bce8d086d0ed2f3a892b895fae3e",
+      "size": [
+        3600,
+        3600
+      ],
+      "tie": [
+        0.0,
+        0.0,
+        0.0,
+        8.0,
+        47.0,
+        0.0
+      ],
+      "scale": [
+        0.0002777777777777778,
+        0.0002777777777777778,
+        0.0
+      ]
+    }
+  ],
+  "dimensions": [
+    458,
+    1286
+  ],
+  "elevation_range_m": [
+    368.0,
+    4133.30126953125
+  ],
+  "north_offsets_m": [
+    43829.33431790745,
+    89481.64676246318
+  ],
+  "north_spacing_m": 99.8956508633637,
+  "tangential_spacing_range_m": [
+    43.83335441854795,
+    89.48985417037984
+  ]
+}

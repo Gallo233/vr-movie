@@ -1,0 +1,10 @@
+{
+  "source": "MOREVFX, The Wandering Earth II, model breakdown",
+  "source_url": "https://www.morevfx.com/en/showcase-en/the-wandering-earth-%E2%85%B1/",
+  "source_second": 558,
+  "source_size_px": [2048, 1154],
+  "crop_xywh_px": [461, 205, 1126, 744],
+  "comparison_size_px": [806, 532],
+  "shaft_centres_px": [[273, 398], [355, 399], [437, 402], [519, 407]],
+  "method": "Centres manually read from the visible shafts, from left to right, after cropping the source frame. Marks are approximate to a few pixels."
+}

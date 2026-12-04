@@ -1,0 +1,28 @@
+{
+  "blender": "5.2.2 LTS",
+  "frame": 12690,
+  "native_pixels_compared": 33554432,
+  "changed_pixels": 0,
+  "integration_sha256": "dab41c6ff921f0e1d7be89877f67048fad129c59dfd1a145270d05ba81bb1c6b",
+  "render_worker_sha256": "d2372cb4435c173a3aa48aefdfb13a2c6dfa73da2342ea5f17a0bdbe0365893a",
+  "horizon_set_signatures": [
+    "0a6205de7a4f74ae563442f86e5adbad8103b1cca9ec6597362e9d50866826e1"
+  ],
+  "transfer_asset_sha256": {
+    "lensed-stars.exr": "cde34ca964113c083d9e2a2bd3b47d20bcbf6b3a226a1c9417e04d7c72e01243",
+    "disk-intersections.exr": "240a36bc6eeb14e9cafd2c61fd72e121ba46bbdc7113a7eaa4c1e6f0cd33759a"
+  },
+  "native_exposure": "Eight native 512-row strips per eye, compared to the reference whole-eye render",
+  "whole_eye_pixel_comparison": {
+    "L": {
+      "different_pixels": 0,
+      "max_linear_error": 0.0,
+      "rgb_half_sha256": "c830499655be09ac6ac845526e1eab6debbda62659b6cb22e7762266c2200d62"
+    },
+    "R": {
+      "different_pixels": 0,
+      "max_linear_error": 0.0,
+      "rgb_half_sha256": "2de960bac30e5f0719be7798abe9320e3e714ba14aa799692944c9dd38ffd332"
+    }
+  }
+}
